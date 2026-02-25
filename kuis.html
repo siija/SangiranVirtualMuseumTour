@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Penggunaan | Sangiran Virtual Museum Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", function (e) {
+            const target = this.getAttribute("href");
+            if (!target || target === "#") return;
+    
+            e.preventDefault();
+    
+            const main = document.querySelector(".main-container");
+            main.classList.add("fade-out");
+    
+            setTimeout(() => {
+                window.location.href = target;
+            }, 350);
+        });
+    });
+    </script>
+<body>
+
+<header class="navbar">
+    <div class="nav-left" style="color: #004C97;">
+        <img src="Logo Sangiran.png" alt="Logo Sangiran" class="nav-logo">
+        <strong>Situs Sangiran</strong>
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="panduan.html">Panduan</a>
+        <a class="active">Kuis</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+</header>
+
+<main class="main-container">
+   <div class="content-card kuis">
+       <div class="hero-text">
+           <h1><strong>KUIS</strong></h1>
+           <p>Kamu akan diarahkan ke Google Form untuk mengerjakan kuis tentang Situs
+            Sangiran dan Manusia Purba. Pastikan Kamu sudah mempelajari materi di
+            Panduan dan Sangiran Virtual Museum Tour terlebih dahulu.</p>
+   
+           <a href="https://forms.gle/cMGmP5oV6MAtipFq8" class="btn-primary">Mulai Mengerjakan</a>
+   
+       </div>
+   </div>
+</main>
+
+</body>
+</html>

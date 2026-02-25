@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Penggunaan | Sangiran Virtual Museum Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", function (e) {
+            const target = this.getAttribute("href");
+            if (!target || target === "#") return;
+    
+            e.preventDefault();
+    
+            const main = document.querySelector(".main-container");
+            main.classList.add("fade-out");
+    
+            setTimeout(() => {
+                window.location.href = target;
+            }, 350);
+        });
+    });
+    </script>
+<body>
+
+<header class="navbar">
+    <div class="nav-left" style="color: #004C97;">
+        <img src="Logo Sangiran.png" alt="Logo Sangiran" class="nav-logo">
+        <strong>Situs Sangiran</strong>
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="kuis.html">Kuis</a>
+        <a class="active">Profil</a>
+    </nav>
+</header>
+
+<main class="main-container">
+    <div class="content-card profil">
+        <div class="hero-text">
+
+            <img src="Foto-profil.png" alt="Foto Profil" class="hero-foto">
+
+            <h1><strong>Muhammad Rijal Fitri Hidayatullah</strong></h1>
+            <h3 style="color: #004C97;">Pengembang Media Pembelajaran</h3>
+            <h3 style="margin-bottom: 40px;">Universitas Sebelas Maret</h3>
+            <p style="line-height: 1.6;">Website ini dikembangkan sebagai media pembelajaran sejarah digital interaktif untuk siswa SMP.
+                Proyek ini merupakan bagian dari penelitian pengembangan media pembelajaran berbasis
+                teknologi digital dan digunakan sebagai bahan penelitian skripsi di bidang Teknologi Pendidikan.</p>
+    
+    
+        </div>
+    </div>
+ </main>
+
+</body>
+</html>

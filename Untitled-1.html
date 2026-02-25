@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sangiran Virtual Museum Tour</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --uns-blue: #004C97;
+            --light-steel: #E3F2FD;
+            --silver: #F5F5F5;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--uns-blue);
+            padding: 15px 60px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: var(--white);
+            font-size: 22px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        section {
+            padding: 80px 60px;
+        }
+
+        /* HERO */
+        .hero {
+            background: 
+                linear-gradient(rgba(0, 76, 151, 0.6), rgba(0, 76, 151, 0.6)),
+                url('https://upload.wikimedia.org/wikipedia/commons/7/7b/Museum_Sangiran.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 140px 40px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 40px;
+        }
+
+        .btn-primary {
+            background-color: var(--uns-blue);
+            color: var(--white);
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        /* PANDUAN */
+        .panduan h2 {
+            color: var(--uns-blue);
+            margin-bottom: 25px;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .step-box {
+            border: 1px solid var(--uns-blue);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .tour-box {
+            background-color: var(--light-steel);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .tour-box iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .info-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .info-box {
+            border: 1px solid var(--uns-blue);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* KUIS */
+        .kuis {
+            background-color: var(--uns-blue);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .btn-white {
+            background-color: var(--white);
+            color: var(--uns-blue);
+            padding: 14px 28px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        /* PROFIL */
+        .profil {
+            background-color: var(--silver);
+        }
+
+        .profil-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        footer {
+            background-color: var(--uns-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .profil-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Sangiran Virtual Museum</h1>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#panduan">Panduan</a></li>
+            <li><a href="#kuis">Kuis</a></li>
+            <li><a href="#profil">Profil</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="beranda">
+    <h2>Sangiran Virtual Museum Tour</h2>
+    <p>Menjelajahi Jejak Manusia Purba dan Evolusi Dunia dari Rumah Anda.</p>
+    <a href="#panduan" class="btn-primary">Pelajari Panduan Belajar</a>
+</section>
+
+<section class="panduan" id="panduan">
+    <h2>Panduan Pembelajaran</h2>
+
+    <h3>Langkah Penggunaan</h3>
+    <div class="steps">
+        <div class="step-box">1. Baca panduan pembelajaran</div>
+        <div class="step-box">2. Eksplorasi Virtual Museum Sangiran</div>
+        <div class="step-box">3. Amati artefak dan informasi</div>
+        <div class="step-box">4. Kerjakan kuis evaluasi</div>
+    </div>
+
+    <div class="tour-box">
+        <h3>Virtual Tour Sangiran</h3>
+        <iframe 
+            src="https://app.lapentor.com/sphere/sangiran-1"
+            allowfullscreen
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <div class="info-boxes">
+        <div class="info-box">
+            <h4>Manfaat Belajar</h4>
+            <p>Pembelajaran sejarah menjadi lebih visual, interaktif, dan kontekstual.</p>
+        </div>
+        <div class="info-box">
+            <h4>Tips Belajar Efektif</h4>
+            <p>Gunakan layar penuh dan catat informasi penting selama eksplorasi.</p>
+        </div>
+    </div>
+</section>
+
+<section class="kuis" id="kuis">
+    <h2>Kuis Sejarah Interaktif</h2>
+    <p>Uji pemahaman Anda setelah menjelajahi Virtual Museum Sangiran.</p>
+    <a 
+        href="https://forms.gle/dXqMTypSUH1JCmUF8" 
+        target="_blank" 
+        class="btn-white">
+        KLIK DI SINI UNTUK MULAI KUIS
+    </a>
+</section>
+
+<section class="profil" id="profil">
+    <div class="profil-container">
+        <div>
+            <h2>Muhammad Rijal Fitri Hidayatullah</h2>
+            <p><strong>Pengembang Media Pembelajaran</strong><br>
+            Prodi Teknologi Pendidikan – Universitas Sebelas Maret</p>
+            <p>
+                Website ini dikembangkan sebagai media pembelajaran sejarah digital interaktif
+                untuk siswa SMP guna meningkatkan pemahaman dan kemampuan mengingat materi
+                manusia purba melalui eksplorasi virtual museum.
+            </p>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/id/6/65/Logo_UNS.png" width="120">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sangiran Virtual Museum Tour | Universitas Sebelas Maret</p>
+</footer>
+
+</body>
+</html>

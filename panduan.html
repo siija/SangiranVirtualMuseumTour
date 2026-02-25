@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Penggunaan | Sangiran Virtual Museum Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", function (e) {
+            const target = this.getAttribute("href");
+            if (!target || target === "#") return;
+    
+            e.preventDefault();
+    
+            const main = document.querySelector(".main-container");
+            main.classList.add("fade-out");
+    
+            setTimeout(() => {
+                window.location.href = target;
+            }, 350);
+        });
+    });
+    </script>
+<body>
+
+<header class="navbar">
+    <div class="nav-left" style="color: #004C97;">
+        <img src="Logo Sangiran.png" alt="Logo Sangiran" class="nav-logo">
+        <strong>Situs Sangiran</strong>
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a class="active">Panduan</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+</header>
+
+<main class="main-container">
+<div class="content-card panduan">
+
+    <h1 class="section-title">Panduan Penggunaan</h2>
+
+    <!-- TUJUAN -->
+    <section>
+        <h3 style="margin-bottom: 8px;">Tujuan Pembelajaran</h3>
+        <p style="margin-bottom: 6px;">Setelah menggunakan media pembelajaran ini, Anda akan mampu:</p>
+        <ul style="margin-left: 20px;" class="blue-list">
+            <li><strong>Memahami</strong><span class="letter1"> perkembangan manusia purba melalui teori evolusi</span></li>
+            <li><strong>Mengenali</strong><span class="letter1"> Homo erectus dan tahap-tahap evolusinya (arkaik, tipik, dan progresif)</span></li>
+            <li><strong>Menjelaskan</strong><span class="letter1"> peran penting Situs Sangiran sebagai Warisan Dunia UNESCO</span></li>
+        </ul>
+    </section>
+
+    <!-- LANGKAH -->
+    <section>
+        <h3 style="margin-bottom: 8px;">Bagaimana Cara Menggunakan Media Ini?</h3>
+
+        <div class="step-box">
+            <h4>Langkah 1: Pelajari Panduan</h4>
+            <p>Baca panduan ini dengan seksama untuk memahami bagaimana media pembelajaran bekerja dan apa yang akan Anda pelajari.</p>
+        </div>
+
+        <div class="step-box">
+            <h4>Langkah 2: Kunjungi Sangiran Virtual Museum Tour</h4>
+            <p>Masuki dunia virtual Museum Sangiran. Jelajahi setiap ruangan, lihat fosil-fosil bersejarah, dan baca penjelasan detail tentang setiap penemuan. Amati dengan teliti dan catat hal-hal penting!</p>
+        </div>
+
+        <div class="step-box">
+            <h4>Langkah 3: Diskusi dan Refleksi</h4>
+            <p>Setelah selesai Sangiran Virtual Museum Tour, diskusikan dengan teman-teman Anda tentang apa yang Anda pelajari. Bagikan pemahaman dan pertanyaan Anda dengan guru.</p>
+        </div>
+
+        <div class="step-box">
+            <h4>Langkah 4: Uji Pengetahuan</h4>
+            <p>Kerjakan kuis untuk mengukur pemahaman.</p>
+        </div>
+    </section>
+
+    <!-- MANFAAT -->
+    <section>
+        <h3 style="margin-bottom: 8px;">Manfaat Belajar dengan Media Digital Ini</h3>
+
+        <div class="grid-3">
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">🌍 Akses Global</h4>
+                <p style="font-weight: 400;">Akses museum kapan saja, di mana saja, tanpa batasan geografis atau waktu kunjungan</p>
+            </div>
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">🔍 Detail Tinggi</h4>
+                <p style="font-weight: 400;">Lihat fosil dan artefak dalam resolusi tinggi dengan zoom dan rotasi 360°</p>
+            </div>
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">🎮 Interaktif</h4>
+                <p style="font-weight: 400;">Pembelajaran yang menyenangkan dan engaging untuk generasi digital</p>
+            </div>
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">📊 Terukur</h4>
+                <p style="font-weight: 400;">Evaluasi diri sendiri melalui kuis untuk mengetahui seberapa baik pemahamanmu</p>
+            </div>
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">⏱ Fleksibel</h4>
+                <p style="font-weight: 400;">Belajar dengan kecepatan Anda sendiri, bisa diulang-ulang kapan perlu</p>
+            </div>
+            <div class="info-card">
+                <h4 style="margin-bottom: 6px;">🏆 Menginspirasi</h4>
+                <p style="font-weight: 400;">Menggali minat sejarah dan arkeologi melalui penemuan yang menakjubkan</p></div>
+        </div>
+    </section>
+
+    <!-- TIPS -->
+    <section>
+        <h3 style="margin-bottom: 8px;">Tips Belajar Efektif</h3>
+        <ul style="margin-left: 20px;">
+            <li>Siapkan diri sebelum belajar</li>
+            <li>Jelajahi dengan rasa ingin tahu</li>
+            <li>Buat catatan penting</li>
+            <li>Ajukan pertanyaan kritis</li>
+            <li>Kerjakan kuis dengan jujur</li>
+        </ul>
+    </section>
+
+    <!-- CTA -->
+    <div class="panduan-action">
+        <a href="https://app.lapentor.com/sphere/sangiran-1" class="btn-primary">Masuk Virtual Museum Tour</a>
+        </div>
+
+</div>
+</main>
+
+</body>
+</html>

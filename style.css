@@ -1,0 +1,215 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #004C97;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #ffffff;
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.nav-menu a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #004C97;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.nav-menu .active {
+    background-color: #004C97;
+    color: white;
+    font-weight: 600;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* MAIN */
+.main-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* CARD */
+.content-card {
+    background-color: white;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 10px;
+    padding: 20px 20px;
+}
+
+.hero-logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.hero-foto {
+    width: 154px;
+    height: 272px;
+    object-fit: contain;
+    margin-bottom: 1px;
+}
+
+.hero-text {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-text h1 {
+    font-size: 28px;
+    color: #2c2c2c;
+    margin-bottom: 6px;
+}
+
+.hero-text p {
+    font-size: 15px;
+    color: #555;
+    max-width: 520px;
+    margin: 0 auto 30px;
+}
+
+.letter1 {color: #2c2c2c}
+
+/* BUTTON */
+.btn-primary {
+    background-color: #004C97;
+    color: white;
+    padding: 10px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    transform: scale(2.5); /* Membesarkan tombol 10% */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Menambah bayangan */
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .content-card {
+        min-height: 300px;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+}
+
+.panduan {
+    padding: 40px 50px;
+    font-size: 14px;
+    color: #333;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.blue-list li {
+    color: #004c97;
+    margin-bottom: 6px;
+}
+
+.step-box {
+    border-left: 4px solid #5a78ff;
+    background: #f7f9ff;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+}
+
+.step-box h4 {
+    margin-bottom: 6px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+}
+
+.info-card {
+    background: #f5f7ff;
+    padding: 16px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.panduan-action {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* PAGE TRANSITION */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-container {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.main-container.fade-out {
+    animation: fadeOut 0.35s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+}

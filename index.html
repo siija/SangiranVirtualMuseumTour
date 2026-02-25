@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title style="color: #004C97;">Sangiran Virtual Museum Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", function (e) {
+            const target = this.getAttribute("href");
+            if (!target || target === "#") return;
+    
+            e.preventDefault();
+    
+            const main = document.querySelector(".main-container");
+            main.classList.add("fade-out");
+    
+            setTimeout(() => {
+                window.location.href = target;
+            }, 350);
+        });
+    });
+    </script>
+<body>
+
+<header class="navbar">
+    <div class="nav-left" style="color: #004C97;">
+        <img src="Logo Sangiran.png" alt="Logo Sangiran" class="nav-logo">
+        <strong>Situs Sangiran</strong>
+    </div>
+    <nav class="nav-menu">
+        <a class="active">Beranda</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+</header>
+
+<!-- MAIN -->
+<main class="main-container">
+    <div class="content-card">
+        <div class="hero-text">
+    
+            <img src="Logo Sangiran.png" alt="Logo Sangiran" class="hero-logo">
+    
+            <h1>Sangiran Virtual Museum Tour</h1>
+            <p>Jelajahi sejarah manusia purba dan situs Sangiran sebagai Warisan Dunia UNESCO melalui pembelajaran interaktif berbasis digital dengan virtual tour dan kuis edukatif.</p>
+    
+            <a href="panduan.html" class="btn-primary">Pelajari Panduan Belajar</a>
+    
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
